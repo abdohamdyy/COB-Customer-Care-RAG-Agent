@@ -1,0 +1,12 @@
+flask
+google-genai
+langgraph
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+scikit-learn
+python-dotenv
+numpy
+requests
+
+

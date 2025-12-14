@@ -1,0 +1,430 @@
+{
+	"info": {
+		"_postman_id": "9cb30c56-9f61-47fb-8a5b-711f31452d02",
+		"name": "COB",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27295204"
+	},
+	"item": [
+		{
+			"name": "health",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/health",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"health"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "health",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/health",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"health"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.1.4 Python/3.11.9"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 10 Dec 2025 23:43:08 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "16"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": \"ok\"\n}"
+				}
+			]
+		},
+		{
+			"name": "chat",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"message\": \"ما هي مواعيد عمل عيادة الجلدية في COB؟\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/chat",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"chat"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"message\": \"ما هي مواعيد عمل عيادة الجلدية في COB؟\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/chat",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"chat"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.1.4 Python/3.11.9"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 10 Dec 2025 23:55:36 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "1204"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"appointment_info\": {},\n    \"calendar_result\": null,\n    \"conversation_id\": \"b802d219-bec4-4090-9a8b-8ba8a6cc3a5b\",\n    \"escalation_reason\": null,\n    \"escalation_summary\": null,\n    \"intent\": \"kb_query\",\n    \"needs_human\": false,\n    \"reply\": \"أنا لست متأكداً من مواعيد عمل عيادة الجلدية تحديداً، لأن هذه المعلومات غير متوفرة لدي حالياً.\\n\\nإذا كنت ترغب في معرفة المواعيد أو حجز موعد، يمكنني تحويلك إلى موظف خدمة عملاء لمساعدتك بشكل أفضل.\",\n    \"tool_used\": \"kb_search\"\n}"
+				},
+				{
+					"name": "chat",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"conversation_id\":\"6af551c5-7b6e-4394-afb7-c40a49e9ae52\",\r\n  \"message\": \"م\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/chat",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"chat"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.1.4 Python/3.11.9"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 00:30:28 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "2095"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"appointment_info\": {},\n    \"calendar_result\": null,\n    \"conversation_id\": \"6af551c5-7b6e-4394-afb7-c40a49e9ae52\",\n    \"escalation_reason\": null,\n    \"escalation_summary\": null,\n    \"intent\": \"kb_query\",\n    \"needs_human\": false,\n    \"reply\": \"أهلاً بك! أنا سعيد بمساعدتك.\\n\\nمواعيد عمل عيادة الجلدية في كوب العيادة الرئيسية بتكون من **السبت للخميس**، من **10 الصبح لغاية 6 المساء**.\\n\\nالعيادة بتقدم خدمات كتير زي استشارات البشرة، علاج حب الشباب، وجلسات الليزر. بس ما تنساش إن **الحجز المسبق ضروري** لكل الإجراءات.\\n\\nلو حابب تعرف، كوب عندها عيادتين: كوب العيادة الرئيسية في وسط البلد وكوب عيادة الشرق. تحب أساعدك في أي تفاصيل تانية؟\",\n    \"tool_used\": \"kb_search\"\n}"
+				},
+				{
+					"name": "chat",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"message\": \"ما هي مواعيد عمل عيادة الجلدية في COB؟\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/chat",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"chat"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.1.4 Python/3.11.9"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 20:28:15 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "1737"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"appointment_info\": {},\n    \"calendar_result\": null,\n    \"conversation_id\": \"ea220dda-8b26-40c2-985b-3370f8037203\",\n    \"escalation_reason\": null,\n    \"escalation_summary\": null,\n    \"intent\": \"kb_query\",\n    \"needs_human\": false,\n    \"reply\": \"أهلاً بك! أنا سعيد بمساعدتك.\\n\\nمواعيد عمل عيادة الجلدية في كوب العيادة الرئيسية بتكون من **السبت للخميس**، من **10 الصبح لحد 6 المساء**.\\n\\nالعيادة بتقدم خدمات كتير زي استشارات البشرة، علاج حب الشباب، جلسات الليزر، والكشف المتابعة.\\n\\nبس خلي بالك، لازم تحجز مسبقاً قبل ما تيجي. لو محتاج تعرف أي حاجة تانية أنا موجود!\",\n    \"tool_used\": \"kb_search\"\n}"
+				}
+			]
+		},
+		{
+			"name": "chat-history",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"message\": \"طب عايزك تحجزلي معاد \",\r\n  \"conversation_id\": \"ea220dda-8b26-40c2-985b-3370f8037203\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/chat",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"chat"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"message\": \"طب عايزك تحجزلي معاد \",\r\n  \"conversation_id\": \"ea220dda-8b26-40c2-985b-3370f8037203\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/chat",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"chat"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.1.4 Python/3.11.9"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 20:30:39 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "656"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"appointment_info\": {},\n    \"calendar_result\": null,\n    \"conversation_id\": \"ea220dda-8b26-40c2-985b-3370f8037203\",\n    \"escalation_reason\": null,\n    \"escalation_summary\": null,\n    \"intent\": \"schedule_appointment\",\n    \"needs_human\": false,\n    \"reply\": \"من فضلك وضّح نوع الخدمة المطلوبة، اليوم والوقت المفضل، واسمك ووسيلة التواصل.\",\n    \"tool_used\": \"appointment_info_extraction\"\n}"
+				},
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"message\": \"احجزلي معاد يوم الحد الساعه 2 اسمى عبدالرحمن وكلمني على رقمي 01288195839 عايزك تحجزلي معاد في عياده الجلديه\",\r\n  \"conversation_id\": \"2a17c04e-6bdd-485a-ae4b-da243b8a790f\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/chat",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"chat"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.1.4 Python/3.11.9"
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 14 Dec 2025 20:38:00 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "769"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"appointment_info\": {\n        \"clinic\": \"dermatology\",\n        \"contact\": \"01288195839\",\n        \"date\": \"2025-12-15\",\n        \"notes\": null,\n        \"patient_name\": \"عبدالرحمن\",\n        \"service_type\": null,\n        \"time\": \"14:00\"\n    },\n    \"calendar_result\": {\n        \"error\": \"CALENDAR_API_ERROR\",\n        \"message\": \"[Errno 2] No such file or directory: 'credentials.json'\",\n        \"success\": false\n    },\n    \"conversation_id\": \"2a17c04e-6bdd-485a-ae4b-da243b8a790f\",\n    \"escalation_reason\": null,\n    \"escalation_summary\": null,\n    \"intent\": \"schedule_appointment\",\n    \"needs_human\": false,\n    \"reply\": \"عذراً، لم أستطع إكمال حجز الموعد: [Errno 2] No such file or directory: 'credentials.json'\",\n    \"tool_used\": \"calendar_booking\"\n}"
+				}
+			]
+		}
+	]
+}

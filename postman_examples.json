@@ -1,0 +1,87 @@
+{
+  "examples": [
+    {
+      "name": "1. استمرار المحادثة - سؤال عن جلسات الليزر",
+      "description": "استخدام نفس conversation_id للتحقق من حفظ الحالة",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/chat",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "conversation_id": "6af551c5-7b6e-4394-afb7-c40a49e9ae52",
+        "message": "شكراً! عايز أعرف تفاصيل أكتر عن جلسات الليزر"
+      }
+    },
+    {
+      "name": "2. حجز موعد - محادثة جديدة",
+      "description": "بدء محادثة جديدة لحجز موعد",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/chat",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "message": "عايز أحجز موعد لجلسة ليزر للبشرة يوم 2025-12-20 الساعة 14:00. اسمي أحمد محمد ورقم الهاتف 01234567890"
+      }
+    },
+    {
+      "name": "3. حجز موعد - معلومات مفصلة",
+      "description": "حجز موعد بمعلومات واضحة ومنظمة",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/chat",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "message": "الخدمة: جلسة ليزر للبشرة، التاريخ: 2025-12-20، الوقت: 14:00، اسم المريض: أحمد محمد، رقم الهاتف: 01234567890، العيادة: كوب العيادة الرئيسية"
+      }
+    },
+    {
+      "name": "4. استمرار حجز الموعد - إضافة معلومات",
+      "description": "استخدام conversation_id من الرد السابق لإكمال معلومات الموعد",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/chat",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "conversation_id": "PUT_CONVERSATION_ID_HERE",
+        "message": "نعم، التاريخ 2025-12-20 والوقت 14:00 مناسبين. العيادة الرئيسية في وسط البلد"
+      }
+    },
+    {
+      "name": "5. حجز موعد - سؤال بسيط",
+      "description": "سؤال بسيط عن حجز موعد",
+      "method": "POST",
+      "url": "http://127.0.0.1:5000/chat",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "message": "عايز أحجز موعد"
+      }
+    },
+    {
+      "name": "6. Health Check",
+      "description": "فحص حالة السيرفر",
+      "method": "GET",
+      "url": "http://127.0.0.1:5000/health",
+      "headers": {},
+      "body": null
+    }
+  ],
+  "instructions": {
+    "note": "استخدم conversation_id من الرد السابق لمتابعة نفس المحادثة",
+    "date_format": "استخدم التاريخ بصيغة YYYY-MM-DD (مثل: 2025-12-20)",
+    "time_format": "استخدم الوقت بصيغة 24 ساعة HH:MM (مثل: 14:00)",
+    "required_fields": [
+      "service_type (نوع الخدمة)",
+      "date (التاريخ)",
+      "time (الوقت)",
+      "patient_name (اسم المريض)",
+      "contact (رقم الهاتف أو الإيميل)"
+    ]
+  }
+}
+
